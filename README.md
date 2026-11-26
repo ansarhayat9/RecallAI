@@ -69,6 +69,33 @@ The system is a **multimodal Final Year Project (FYP)**: one dual-role Kotlin An
 
 ---
 
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/31873c6c-403a-4734-8a6b-8bd9ee6482a2" height="420" alt="Caregiver dashboard" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/a6b1efdc-723a-4e1c-bf06-361a90e488c0" height="420" alt="Patient dashboard" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/3b4280d6-e8e6-4258-a322-809946725ff7" height="420" alt="Therapist chat" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Caregiver</b></td>
+    <td align="center"><b>Patient Dashboard</b></td>
+    <td align="center"><b>Therapist Chat</b></td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/532c35cf-2db1-4ebb-b34f-07661c336611" height="380" alt="Recall memories" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/847768be-cdd7-461b-85b2-f353e0dc7777" height="380" alt="Object detection" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Recall Memories</b></td>
+    <td align="center"><b>Object Locator</b></td>
+  </tr>
+</table>
+
+
 ## Tech stack
 
 ### Mobile
